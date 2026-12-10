@@ -7,7 +7,7 @@
 <br>
 
 <p>
-  B.E. Computer Science Engineering student at Chitkara University ('28) &amp; Head of C2S2 Reflection Art Club.
+  B.E. Computer Science Engineering student at Chitkara University ('28) &amp; Former Head of C2S2 Reflection Art Club.
   Fascinated by operating systems, local AI, terminal interfaces, and self-hosted software with deliberate visual character.
 </p>
 
@@ -23,32 +23,32 @@
 <ul>
   <li>
     <strong><a href="https://github.com/bluspx/terMusic">terMusic</a></strong>:
-    ASCII-first terminal music visualiser and player HUD for Linux, macOS, and Windows — 24-bit TrueColor album art, PipeWire CAVA spectrum, and LRCLIB synced lyrics.
+    ASCII-first terminal music visualiser and player HUD with 24-bit TrueColor cover art, PipeWire spectrum, and synced lyrics.
     · <a href="https://github.com/bluspx/terMusic">github</a>
   </li>
   <li>
     <strong><a href="https://github.com/bluspx/SubmitDesk">SubmitDesk</a></strong>:
-    Full-stack assignment submission platform with MCQ auto-grading, class enrollment, deadlines, and teacher feedback workflows in React, Node.js, Express, and MongoDB.
+    Full-stack assignment submission and MCQ auto-grading platform built with React, Node.js, Express, and MongoDB.
     · <a href="https://github.com/bluspx/SubmitDesk">github</a>
   </li>
   <li>
     <strong><a href="https://github.com/bluspx/pvtSearchEng">Private Search Engine</a></strong>:
-    Privacy-focused self-hosted SearXNG meta-search instance in Linux and Docker Compose with stripped tracking parameters and isolated outbound queries.
+    Self-hosted SearXNG meta-search stack on Linux and Docker Compose with zero tracking headers.
     · <a href="https://github.com/bluspx/pvtSearchEng">github</a>
   </li>
   <li>
     <strong><a href="https://github.com/bluspx/Diabetes_Prediction_System_AIML">Diabetes Prediction System</a></strong>:
-    End-to-end binary classification ML pipeline evaluating clinical indicators with Scikit-Learn and an interactive Streamlit interface.
+    Binary classification ML pipeline for clinical indicators using Scikit-Learn and Streamlit.
     · <a href="https://github.com/bluspx/Diabetes_Prediction_System_AIML">github</a>
   </li>
 </ul>
 
-<h2>
+<!-- <h2>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/label-labs-dark.svg">
     <img alt="labs & micro-utilities" src="assets/label-labs-light.svg">
-  </picture>
-</h2>
+  </picture> -->
+<!-- </h2>
 
 <ul>
   <li>
@@ -61,7 +61,7 @@
     Minimal Express v5 + MongoDB URL shortener with cryptographic Base62 codes, atomic click tracking, rolling-window rate limiting, and client-side QR export.
     · <a href="https://github.com/bluspx/urlShortner">github</a>
   </li>
-</ul>
+</ul> -->
 
 <h2>
   <picture>
@@ -105,6 +105,6 @@
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/wire-blueprint-dark.svg">
-  <img alt="" src="assets/wire-blueprint-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/digital-playground-dark.svg">
+  <img alt="Digital Playground — an experimental developer workspace" src="assets/digital-playground-light.svg" width="100%">
 </picture>
