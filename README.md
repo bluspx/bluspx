@@ -105,6 +105,6 @@
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/signal-rule-dark.svg">
-  <img alt="" src="assets/signal-rule-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/redstone-rule-dark.svg">
+  <img alt="" src="assets/redstone-rule-light.svg" width="100%">
 </picture>

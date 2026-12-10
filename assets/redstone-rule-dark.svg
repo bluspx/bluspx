@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 32" width="1200" height="32" role="img" aria-label="Minecraft redstone signal divider">
+  <defs>
+    <linearGradient id="redstoneBeam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#EF4444" stop-opacity="0" />
+      <stop offset="45%" stop-color="#EF4444" stop-opacity="0.75" />
+      <stop offset="85%" stop-color="#F87171" stop-opacity="1" />
+      <stop offset="100%" stop-color="#FDE68A" stop-opacity="1" />
+    </linearGradient>
+    <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.65" />
+      <stop offset="60%" stop-color="#F59E0B" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="trackClip">
+      <rect x="20" y="0" width="1158" height="32" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .rs-pulse {
+      animation: rsTravel 5.6s linear infinite;
+    }
+    .rs-repeater-pin {
+      animation: rsRepeater 5.6s linear infinite;
+    }
+    .rs-lamp-lit {
+      animation: rsLamp 5.6s ease-out infinite;
+    }
+
+    @keyframes rsTravel {
+      0% { transform: translateX(-160px); opacity: 0; }
+      5% { opacity: 1; }
+      82% { transform: translateX(1176px); opacity: 1; }
+      86%, 100% { transform: translateX(1200px); opacity: 0; }
+    }
+    @keyframes rsRepeater {
+      0%, 40% { opacity: 0.22; }
+      44%, 52% { opacity: 1; }
+      58%, 100% { opacity: 0.22; }
+    }
+    @keyframes rsLamp {
+      0%, 79% { opacity: 0.08; }
+      83%, 91% { opacity: 1; }
+      98%, 100% { opacity: 0.08; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .rs-pulse {
+        animation: none;
+        transform: translateX(480px);
+        opacity: 1;
+      }
+      .rs-repeater-pin {
+        animation: none;
+        opacity: 0.9;
+      }
+      .rs-lamp-lit {
+        animation: none;
+        opacity: 0.75;
+      }
+    }
+  </style>
+
+  <!-- Left: Pixel Redstone Torch -->
+  <g shape-rendering="crispEdges">
+    <rect x="10" y="16" width="4" height="8" fill="#6B4F35" />
+    <rect x="9" y="10" width="6" height="6" fill="#EF4444" opacity="0.9" />
+    <rect x="10" y="11" width="4" height="4" fill="#FCA5A5" />
+    <rect x="11" y="12" width="2" height="2" fill="#FEF3C7" />
+  </g>
+
+  <!-- Unpowered Redstone Dust Track (pixel dashes) -->
+  <line x1="22" y1="16" x2="1176" y2="16" stroke="rgba(239, 68, 68, 0.22)" stroke-width="2" stroke-dasharray="4 4" />
+
+  <!-- Moving Redstone Pulse (clipped between torch and lamp) -->
+  <g clip-path="url(#trackClip)">
+    <g class="rs-pulse">
+      <rect x="0" y="15" width="140" height="2" fill="url(#redstoneBeam)" />
+      <!-- Trailing pixel dust sparks -->
+      <rect x="86" y="12" width="2" height="2" fill="#EF4444" opacity="0.55" />
+      <rect x="112" y="18" width="2" height="2" fill="#F87171" opacity="0.7" />
+      <rect x="128" y="13" width="2" height="2" fill="#FBBF24" opacity="0.85" />
+      <!-- Leading bright pixel node -->
+      <rect x="138" y="14" width="4" height="4" fill="#FDE68A" />
+    </g>
+  </g>
+
+  <!-- Center: Minimal Pixel Redstone Repeater -->
+  <g shape-rendering="crispEdges">
+    <rect x="589" y="12" width="22" height="8" fill="#1F242D" stroke="rgba(212, 216, 223, 0.28)" stroke-width="1" />
+    <!-- Static input torch -->
+    <rect x="593" y="14" width="3" height="4" fill="#EF4444" />
+    <!-- Pulsing output torch -->
+    <rect class="rs-repeater-pin" x="604" y="14" width="3" height="4" fill="#FCA5A5" />
+  </g>
+
+  <!-- Right: Pixel Redstone Lamp -->
+  <g>
+    <circle class="rs-lamp-lit" cx="1188" cy="16" r="15" fill="url(#lampGlow)" />
+    <g shape-rendering="crispEdges">
+      <rect x="1182" y="10" width="12" height="12" fill="#2A211B" stroke="rgba(217, 170, 110, 0.45)" stroke-width="1" />
+      <rect class="rs-lamp-lit" x="1184" y="12" width="8" height="8" fill="#F59E0B" />
+      <rect class="rs-lamp-lit" x="1186" y="14" width="4" height="4" fill="#FDE68A" />
+    </g>
+  </g>
+</svg>
